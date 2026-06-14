@@ -1,5 +1,14 @@
 # Changelog
 
+> Vollständiger, versionierter Verlauf auch als [CHANGELOG.md](https://github.com/G4MEOVER18/g4meover-security-suite/blob/main/CHANGELOG.md) im Repo. Releases: [GitHub Releases](https://github.com/G4MEOVER18/g4meover-security-suite/releases).
+
+## v2.4.0 — Professionalisierung (Release)
+- **Sicherheit**: `suite_config.json` wird nicht mehr in die `.exe` gebündelt (verhinderte API-Key-Leak); atomares, abgesichertes Config-Handling
+- **Dokumentation**: MIT-`LICENSE`, überarbeitetes README, `CHANGELOG.md`, `requirements.txt`
+- **Kontakt & Support**: E-Mail und Spenden-Optionen im About-Dialog und im Hilfe-Bereich
+- Zentrale Projekt-Metadaten in `utils/meta.py` (Single Source of Truth)
+- Erstes getaggtes Release (`v2.4.0`) mit eigenständiger `.exe` als Asset
+
 ## v2.4 — Tab-Konsolidierung & aktive Tests
 - Module in **10 Kategorie-Tabs** gruppiert (verschachtelte Notebooks) für eine aufgeräumte
   Oberfläche
